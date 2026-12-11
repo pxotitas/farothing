@@ -1,0 +1,14 @@
+.footer {
+  margin-top: 16px;
+  padding: 8px;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--md-on-surface-variant);
+  background: color-mix(in srgb, var(--md-surface-container-lowest) 85%, transparent);
+  border: 1px solid var(--md-outline-variant);
+  border-radius: var(--radius);
+}
+
+.footer p {
+  margin: 0;
+}

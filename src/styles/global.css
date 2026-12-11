@@ -1,0 +1,97 @@
+@import '@fontsource/dotgothic16/latin-400.css';
+@import '@fontsource/m-plus-rounded-1c/latin-400.css';
+@import '@fontsource/m-plus-rounded-1c/latin-700.css';
+
+:root {
+  --font-pixel: 'DotGothic16', monospace;
+  --font-body: 'M PLUS Rounded 1c', system-ui, sans-serif;
+  --gingham-ink: color-mix(in srgb, var(--md-primary-container) 40%, transparent);
+  --gingham: linear-gradient(90deg, var(--gingham-ink) 50%, transparent 50%),
+    linear-gradient(var(--gingham-ink) 50%, transparent 50%);
+  --radius: 4px;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 15px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  line-height: 1.55;
+  color: var(--md-on-surface);
+  background-color: var(--md-surface);
+  background-image: var(--gingham);
+  background-size: 26px 26px;
+  cursor: default;
+}
+
+body[data-page='aleatoriedades'] {
+  background: var(--page-bg) center / cover fixed, #5d95d8;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-weight: 400;
+  font-family: var(--font-pixel);
+}
+
+p {
+  margin: 0 0 0.6em;
+}
+
+a {
+  color: var(--md-primary);
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  color: var(--md-tertiary);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px dashed var(--md-tertiary);
+  outline-offset: 2px;
+}
+
+img {
+  max-width: 100%;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
