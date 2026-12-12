@@ -193,10 +193,12 @@
   font-size: 0.8rem;
 }
 
-.buttons span span {
-  font-size: 0.6rem;
-}
-
+.buttons span span,
 .buttons a span {
   font-size: 0.6rem;
+  white-space: nowrap;
+}
+
+.buttons small {
+  font-size: 0.38rem;
 }

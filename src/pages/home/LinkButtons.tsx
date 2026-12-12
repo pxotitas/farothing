@@ -1,11 +1,13 @@
 import styles from './Home.module.css'
 
-const BUTTONS = [
+type LinkButton = { label: string; sub: string; small?: string; href?: string }
+
+const BUTTONS: LinkButton[] = [
   { label: 'farofa', sub: 'de areia', href: '#/' },
-  { label: 'feito no vim', sub: '(mentira)', href: undefined },
-  { label: 'best viewed', sub: 'em 800x600', href: undefined },
+  { label: 'feito no vim', sub: '(mentira)' },
+  { label: 'best viewed', sub: 'em 800x600' },
   { label: 'm3', sub: 'tonal spot', href: 'https://m3.material.io/' },
-  { label: 'evangelion', sub: 'entra no robô caralho', href: undefined },
+  { label: 'evangelion', sub: 'entra no robô', small: 'caralho' },
   { label: 'segredo', sub: 'não clica aq, porra', href: '#/vai-passar-mal' },
 ]
 
@@ -16,7 +18,10 @@ export function LinkButtons() {
         const content = (
           <>
             <strong>{button.label}</strong>
-            <span>{button.sub}</span>
+            <span>
+              {button.sub}
+              {button.small && <small> {button.small}</small>}
+            </span>
           </>
         )
         return (
