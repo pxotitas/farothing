@@ -1,0 +1,466 @@
+{
+  "aviso": "piadas ruins de propósito. reclamações: /dev/null",
+  "total": 92,
+  "piadas": [
+    {
+      "id": 1,
+      "pergunta": "o que o pato disse pra pata?",
+      "resposta": "vem quá!"
+    },
+    {
+      "id": 2,
+      "pergunta": "por que o livro de matemática ficou triste?",
+      "resposta": "porque tinha muitos problemas."
+    },
+    {
+      "id": 3,
+      "pergunta": "qual é o doce preferido do átomo?",
+      "resposta": "pé de moléculas."
+    },
+    {
+      "id": 4,
+      "pergunta": "o que o zero disse pro oito?",
+      "resposta": "que cinto bonito!"
+    },
+    {
+      "id": 5,
+      "pergunta": "por que a vaca foi pro espaço?",
+      "resposta": "pra se encontrar com a vaca láctea."
+    },
+    {
+      "id": 6,
+      "pergunta": "qual é o café mais perigoso do mundo?",
+      "resposta": "o ex-presso."
+    },
+    {
+      "id": 7,
+      "pergunta": "o que é um pontinho amarelo no céu?",
+      "resposta": "um yellowcóptero."
+    },
+    {
+      "id": 8,
+      "pergunta": "qual é o animal mais antigo do mundo?",
+      "resposta": "a zebra, porque é em preto e branco."
+    },
+    {
+      "id": 9,
+      "pergunta": "por que o pinheiro não se perde na floresta?",
+      "resposta": "porque ele tem um pinho."
+    },
+    {
+      "id": 10,
+      "pergunta": "o que o tomate foi fazer no banco?",
+      "resposta": "tirar extrato."
+    },
+    {
+      "id": 11,
+      "pergunta": "qual é o contrário de volátil?",
+      "resposta": "vem cá sobrinho."
+    },
+    {
+      "id": 12,
+      "pergunta": "como o elétron atende o telefone?",
+      "resposta": "próton!"
+    },
+    {
+      "id": 13,
+      "pergunta": "por que o jacaré tirou o filho da escola?",
+      "resposta": "porque ele réptil de ano."
+    },
+    {
+      "id": 14,
+      "pergunta": "qual é a fruta que anda de trem?",
+      "resposta": "o kiwiiiii."
+    },
+    {
+      "id": 15,
+      "pergunta": "o que é que dá muito trabalho pro computador?",
+      "resposta": "o mouse, que vive dando clique."
+    },
+    {
+      "id": 16,
+      "pergunta": "qual é o rei dos queijos?",
+      "resposta": "o reiqueijão."
+    },
+    {
+      "id": 17,
+      "pergunta": "por que o espanador não luta caratê?",
+      "resposta": "porque ele luta capoeira."
+    },
+    {
+      "id": 18,
+      "pergunta": "o que o cavalo foi fazer no orelhão?",
+      "resposta": "passar um trote."
+    },
+    {
+      "id": 19,
+      "pergunta": "qual é o peixe que caiu do décimo andar?",
+      "resposta": "aaaaaaaaatum."
+    },
+    {
+      "id": 20,
+      "pergunta": "o que acontece quando chove na inglaterra?",
+      "resposta": "vira inglalama."
+    },
+    {
+      "id": 21,
+      "pergunta": "qual é o cúmulo da paciência?",
+      "resposta": "esperar o sol nascer quadrado pra tirar uma foto 3x4."
+    },
+    {
+      "id": 22,
+      "pergunta": "por que a plantinha não foi atendida no hospital?",
+      "resposta": "porque só tinha médico de plantão."
+    },
+    {
+      "id": 23,
+      "pergunta": "o que o cadarço falou pro tênis?",
+      "resposta": "tô amarrado em você."
+    },
+    {
+      "id": 24,
+      "pergunta": "qual é a cidade brasileira que não tem táxi?",
+      "resposta": "uberlândia."
+    },
+    {
+      "id": 25,
+      "pergunta": "como se chama o boi que cai do penhasco?",
+      "resposta": "boi-ng."
+    },
+    {
+      "id": 26,
+      "pergunta": "qual é o santo que mais gosta de festa?",
+      "resposta": "são mbinha."
+    },
+    {
+      "id": 27,
+      "pergunta": "por que o galo canta de olho fechado?",
+      "resposta": "porque ele já sabe a letra de cor."
+    },
+    {
+      "id": 28,
+      "pergunta": "o que é um vegetariano que come carne?",
+      "resposta": "um ex-vegetariano."
+    },
+    {
+      "id": 29,
+      "pergunta": "qual é o super-herói que mais dá risada?",
+      "resposta": "o batman, porque ele bat-ri."
+    },
+    {
+      "id": 30,
+      "pergunta": "por que o pão não entende a torrada?",
+      "resposta": "porque ela já passou por muita coisa."
+    },
+    {
+      "id": 31,
+      "pergunta": "o que o lápis disse pro papel?",
+      "resposta": "tô te achando apontado hoje."
+    },
+    {
+      "id": 32,
+      "pergunta": "qual é a comida que liga e desliga?",
+      "resposta": "o strogon-off."
+    },
+    {
+      "id": 33,
+      "pergunta": "como o mar se despede da praia?",
+      "resposta": "ele dá um tchauzinho de onda."
+    },
+    {
+      "id": 34,
+      "pergunta": "o que é um cachorro no deserto?",
+      "resposta": "um cão-queimado."
+    },
+    {
+      "id": 35,
+      "pergunta": "qual é o país que mais gosta de caminhar?",
+      "resposta": "o pé-ru."
+    },
+    {
+      "id": 36,
+      "pergunta": "por que a geladeira foi pra terapia?",
+      "resposta": "porque ela não conseguia lidar com as coisas que guardava."
+    },
+    {
+      "id": 37,
+      "pergunta": "qual é o instrumento musical mais limpo?",
+      "resposta": "o sax-ofone, porque vive no banho."
+    },
+    {
+      "id": 38,
+      "pergunta": "o que o chão falou pra mesa?",
+      "resposta": "para de me olhar com esse pé atrás."
+    },
+    {
+      "id": 39,
+      "pergunta": "por que o computador foi ao médico?",
+      "resposta": "porque estava com vírus."
+    },
+    {
+      "id": 40,
+      "pergunta": "qual é o animal que não vale mais nada?",
+      "resposta": "o javali."
+    },
+    {
+      "id": 41,
+      "pergunta": "o que a impressora falou pra outra?",
+      "resposta": "essa folha é sua ou é impressão minha?"
+    },
+    {
+      "id": 42,
+      "pergunta": "qual é a música preferida do esqueleto?",
+      "resposta": "osso de cada dia."
+    },
+    {
+      "id": 43,
+      "pergunta": "o que o pagodeiro foi fazer na igreja?",
+      "resposta": "cantar pá god."
+    },
+    {
+      "id": 44,
+      "pergunta": "por que o pato não usa celular?",
+      "resposta": "porque ele prefere o quá-quá-quá ao vivo."
+    },
+    {
+      "id": 45,
+      "pergunta": "qual é o cereal mais bem educado?",
+      "resposta": "o sucri-licença."
+    },
+    {
+      "id": 46,
+      "pergunta": "o que acontece se você jogar um ovo azul no mar vermelho?",
+      "resposta": "ele molha."
+    },
+    {
+      "id": 47,
+      "pergunta": "qual é o queijo que fica de pé?",
+      "resposta": "o queijo de minas gerais, que nunca senta."
+    },
+    {
+      "id": 48,
+      "pergunta": "por que o lençol não dorme?",
+      "resposta": "porque ele vive acordado na cama."
+    },
+    {
+      "id": 49,
+      "pergunta": "o que o pão de queijo disse no aniversário?",
+      "resposta": "que festa mais mineira, uai."
+    },
+    {
+      "id": 50,
+      "pergunta": "qual é o rio mais chique do brasil?",
+      "resposta": "o rio grande do sul, porque tem até estado."
+    },
+    {
+      "id": 51,
+      "pergunta": "por que a matemática é a melhor amiga do professor?",
+      "resposta": "porque ela sempre conta com ele."
+    },
+    {
+      "id": 52,
+      "pergunta": "qual é o cúmulo da rapidez?",
+      "resposta": "fechar a gaveta e trancar a mão lá dentro antes."
+    },
+    {
+      "id": 53,
+      "pergunta": "o que é um peixe com dois joelhos?",
+      "resposta": "um peixe de duas pernas, você não tá prestando atenção."
+    },
+    {
+      "id": 54,
+      "pergunta": "qual é a fruta mais engraçada?",
+      "resposta": "a ba-na-na-na-na."
+    },
+    {
+      "id": 55,
+      "pergunta": "por que o elevador é tão bem educado?",
+      "resposta": "porque ele sempre dá licença pra todo andar."
+    },
+    {
+      "id": 56,
+      "pergunta": "como se chama um cavalo que mora no prédio?",
+      "resposta": "cavalo de andar."
+    },
+    {
+      "id": 57,
+      "pergunta": "qual é o lugar mais frio da escola?",
+      "resposta": "o canto, porque lá faz noventa graus."
+    },
+    {
+      "id": 58,
+      "pergunta": "o que a nuvem disse pro avião?",
+      "resposta": "desvia que eu tô carregada."
+    },
+    {
+      "id": 59,
+      "pergunta": "por que o caderno vive cansado?",
+      "resposta": "porque ele tem muitas linhas pra cumprir."
+    },
+    {
+      "id": 60,
+      "pergunta": "qual é o peixe mais famoso?",
+      "resposta": "o peixe-estrela."
+    },
+    {
+      "id": 61,
+      "pergunta": "o que o abacate falou pro abacaxi?",
+      "resposta": "você é muito espinhoso, aprende comigo a ser cremoso."
+    },
+    {
+      "id": 62,
+      "pergunta": "qual é o animal que tem as melhores notas?",
+      "resposta": "a abelha, porque vive tirando mel."
+    },
+    {
+      "id": 63,
+      "pergunta": "por que o relógio foi pro castigo?",
+      "resposta": "porque ele vivia dando corda."
+    },
+    {
+      "id": 64,
+      "pergunta": "o que o oceano disse pra ilha?",
+      "resposta": "para de ser tão isolada."
+    },
+    {
+      "id": 65,
+      "pergunta": "qual é a ave que é boa de matemática?",
+      "resposta": "a calculadorinha... digo, a coruja, porque ela conta tudo de noite."
+    },
+    {
+      "id": 66,
+      "pergunta": "por que o fantasma não mente?",
+      "resposta": "porque dá pra ver através dele."
+    },
+    {
+      "id": 67,
+      "pergunta": "qual é o carro que fica mais feliz no inverno?",
+      "resposta": "o fusca-quentinho."
+    },
+    {
+      "id": 68,
+      "pergunta": "o que o semáforo disse pro carro?",
+      "resposta": "não me olha que eu tô mudando."
+    },
+    {
+      "id": 69,
+      "pergunta": "por que a pizza foi pra escola?",
+      "resposta": "pra ficar mais esperta... e com mais cobertura."
+    },
+    {
+      "id": 70,
+      "pergunta": "qual é a dança preferida da galinha?",
+      "resposta": "o có-có-có-reografia."
+    },
+    {
+      "id": 71,
+      "pergunta": "o que o sorvete disse quando viu o sol?",
+      "resposta": "tô derretendo por você."
+    },
+    {
+      "id": 72,
+      "pergunta": "qual é o doce que é mais rápido?",
+      "resposta": "o pé-de-moleque, porque corre."
+    },
+    {
+      "id": 73,
+      "pergunta": "por que o vampiro é ruim em futebol?",
+      "resposta": "porque ele sempre perde o sangue frio."
+    },
+    {
+      "id": 74,
+      "pergunta": "qual é o cúmulo da preguiça?",
+      "resposta": "tirar um cochilo pra descansar do sono."
+    },
+    {
+      "id": 75,
+      "pergunta": "o que o sapato falou pra meia?",
+      "resposta": "você me deixa todo chulé."
+    },
+    {
+      "id": 76,
+      "pergunta": "por que o tijolo é um ótimo amigo?",
+      "resposta": "porque ele sempre te dá uma base."
+    },
+    {
+      "id": 77,
+      "pergunta": "qual é a planta que mais gosta de fofoca?",
+      "resposta": "a samambaia, ela vive pendurada ouvindo tudo."
+    },
+    {
+      "id": 78,
+      "pergunta": "o que a vassoura disse pro rodo?",
+      "resposta": "vamos dar uma varrida nessa conversa."
+    },
+    {
+      "id": 79,
+      "pergunta": "por que a régua não briga com ninguém?",
+      "resposta": "porque ela sabe medir as palavras."
+    },
+    {
+      "id": 80,
+      "pergunta": "qual é o animal mais organizado?",
+      "resposta": "o polvo, ele tem braço pra tudo."
+    },
+    {
+      "id": 81,
+      "pergunta": "o que o wi-fi disse pro roteador?",
+      "resposta": "sem você eu fico sem sinal de vida."
+    },
+    {
+      "id": 82,
+      "pergunta": "por que o desenvolvedor usa óculos?",
+      "resposta": "porque ele não consegue c#."
+    },
+    {
+      "id": 83,
+      "pergunta": "qual é o bicho que mais gosta de css?",
+      "resposta": "o lagarto, porque vive no float."
+    },
+    {
+      "id": 84,
+      "pergunta": "por que o javascript foi ao psicólogo?",
+      "resposta": "porque ele não sabia se era null ou undefined."
+    },
+    {
+      "id": 85,
+      "pergunta": "como o programador abre um pote de pepino?",
+      "resposta": "ele joga pro estagiário e diz que é bug de produção... ops, de pote."
+    },
+    {
+      "id": 86,
+      "pergunta": "qual é a fruta preferida do designer?",
+      "resposta": "o melão, porque ele é bem alinhado... no centro."
+    },
+    {
+      "id": 87,
+      "pergunta": "por que o pixel não foi pra festa?",
+      "resposta": "porque ele não tinha resolução."
+    },
+    {
+      "id": 88,
+      "pergunta": "o que o html disse pro css?",
+      "resposta": "sem você eu não tenho estilo nenhum."
+    },
+    {
+      "id": 89,
+      "pergunta": "por que a div foi pro terapeuta?",
+      "resposta": "porque ninguém conseguia centralizar ela."
+    },
+    {
+      "id": 90,
+      "pergunta": "qual é a fruta que mais gosta de git?",
+      "resposta": "a pêra, porque ela faz merge."
+    },
+    {
+      "id": 91,
+      "pergunta": "o que o shinji disse pro robô?",
+      "resposta": "eu não vou entrar no robô. (entrou)"
+    },
+    {
+      "id": 92,
+      "pergunta": "por que o farofa não come farofa?",
+      "resposta": "porque seria canibalismo."
+    }
+  ]
+}

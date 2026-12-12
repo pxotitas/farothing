@@ -1,0 +1,42 @@
+.desktop {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+  gap: 14px;
+  align-items: start;
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.taskbar {
+  position: sticky;
+  bottom: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  font-size: 0.85rem;
+  color: var(--md-on-primary);
+  background: var(--md-primary);
+  border: 1px solid var(--md-on-primary-container);
+  border-radius: 6px;
+}
+
+.taskbar button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  cursor: pointer;
+  color: var(--md-on-primary-container);
+  background: var(--md-primary-container);
+  border: 1px solid var(--md-on-primary);
+  border-radius: 3px;
+}
+
+.taskbar button svg {
+  width: 16px;
+  height: 16px;
+}
