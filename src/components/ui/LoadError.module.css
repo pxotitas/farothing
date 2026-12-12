@@ -1,0 +1,10 @@
+.muted {
+  font-size: 0.9rem;
+  color: var(--md-on-surface-variant);
+}
+
+.empty {
+  padding: 12px;
+  text-align: center;
+  border: 1px dashed var(--md-outline);
+}

@@ -1,0 +1,37 @@
+.code {
+  margin: 6px 0 10px;
+  padding: 10px;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  background: var(--md-surface-container-high);
+  border: 1px dashed var(--md-outline);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.table th,
+.table td {
+  padding: 4px 8px;
+  text-align: left;
+  vertical-align: top;
+  border: 1px solid var(--md-outline-variant);
+}
+
+.table th {
+  font-weight: 400;
+  font-family: var(--font-pixel);
+  background: var(--md-surface-container);
+}
+
+.steps {
+  margin: 0;
+  padding-left: 1.4em;
+}
+
+.steps li + li {
+  margin-top: 4px;
+}

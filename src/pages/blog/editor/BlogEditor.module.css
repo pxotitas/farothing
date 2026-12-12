@@ -1,0 +1,195 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 14px;
+  margin-top: 10px;
+}
+
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.field label {
+  font-family: var(--font-pixel);
+  font-size: 0.9rem;
+  color: var(--md-primary);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 5px 8px;
+  background: var(--md-surface-container-low);
+  border: 1px solid var(--md-outline);
+  border-radius: 2px;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: 2px solid var(--md-primary);
+  outline-offset: 0;
+}
+
+.field input[aria-invalid='true'] {
+  border-color: var(--md-error);
+}
+
+.error {
+  font-size: 0.8rem;
+  color: var(--md-error);
+}
+
+.help {
+  font-size: 0.8rem;
+  color: var(--md-on-surface-variant);
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  align-self: end;
+}
+
+.check input {
+  accent-color: var(--md-primary);
+}
+
+.split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 860px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.split textarea {
+  min-height: 380px;
+  resize: vertical;
+  font-family: ui-monospace, monospace;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.preview {
+  position: relative;
+  min-height: 380px;
+  max-height: 640px;
+  padding: 22px 12px 10px;
+  overflow-y: auto;
+  background: var(--md-surface-container-lowest);
+  border: 1px dashed var(--md-primary);
+}
+
+.previewLabel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0 6px;
+  font-family: var(--font-pixel);
+  font-size: 0.8rem;
+  color: var(--md-on-primary);
+  background: var(--md-primary);
+}
+
+.drop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 18px;
+  cursor: pointer;
+  text-align: center;
+  color: var(--md-on-surface-variant);
+  border: 2px dashed var(--md-outline);
+}
+
+.drop svg {
+  width: 28px;
+  height: 28px;
+  color: var(--md-primary);
+}
+
+.drop:hover,
+.dragging {
+  background: var(--md-primary-container);
+  border-color: var(--md-primary);
+}
+
+.drop:focus-within {
+  outline: 2px dashed var(--md-tertiary);
+  outline-offset: 2px;
+}
+
+.images {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 10px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.images li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 6px;
+  border: 1px solid var(--md-outline-variant);
+}
+
+.images img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.images code {
+  overflow: hidden;
+  font-size: 0.75rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.imageActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.imageActions button {
+  padding: 1px 6px;
+  font-size: 0.8rem;
+}
+
+.actions {
+  position: sticky;
+  bottom: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px;
+  background: var(--md-surface-container-lowest);
+  border: 1px solid var(--md-outline-variant);
+  border-radius: var(--radius);
+  box-shadow: 1px 1px 0 var(--md-outline-variant);
+}
