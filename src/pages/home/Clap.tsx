@@ -16,7 +16,7 @@ export function Clap() {
 
   return (
     <p className={styles.clap}>
-      gostou do site? dá uma palminha (eu leio todas)
+      gostou do site? dá uma palminha (eu leio todas juro veyr)
       <button type="button" onClick={clap}>
         <Hand aria-hidden="true" />
         palminha

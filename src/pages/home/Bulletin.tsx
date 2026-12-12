@@ -3,11 +3,11 @@ import styles from './Home.module.css'
 const NOTES = [
   {
     date: '11/12/2026',
-    text: 'site novo no ar!! foi feito com muito amor e pouquíssimo sono. se achar bug, finge que é feature.',
+    text: 'fiz mais uma merda aki, gostaram???',
   },
   {
     date: '10/12/2026',
-    text: 'descobri que dá pra centralizar div com grid. a vida nunca mais foi a mesma.',
+    text: 'descobri que dá pra centralizar div com grid. lifechanging....',
   },
 ]
 
