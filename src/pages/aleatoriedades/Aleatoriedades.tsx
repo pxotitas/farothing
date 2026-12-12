@@ -41,7 +41,8 @@ function usePageBackground() {
   useEffect(() => {
     const body = document.body
     body.dataset.page = 'aleatoriedades'
-    body.style.setProperty('--page-bg', `url("${asset('aleatoriedades/bliss.jpg')}")`)
+    const background = new URL(asset('aleatoriedades/bliss.jpg'), document.baseURI)
+    body.style.setProperty('--page-bg', `url("${background.href}")`)
     return () => {
       delete body.dataset.page
       body.style.removeProperty('--page-bg')
