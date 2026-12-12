@@ -107,3 +107,9 @@
   font-size: 2rem;
   color: var(--md-primary);
 }
+
+.gif {
+  display: block;
+  width: 100%;
+  border: 2px inset var(--md-outline);
+}
