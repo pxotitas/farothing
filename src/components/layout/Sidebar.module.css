@@ -192,3 +192,7 @@
     min-height: 48px;
   }
 }
+
+.slot {
+  display: contents;
+}

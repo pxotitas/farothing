@@ -9,6 +9,22 @@
   grid-column: 1 / -1;
 }
 
+@media (min-width: 981px) {
+  .left {
+    margin-top: 6px;
+    transform: rotate(1.5deg);
+  }
+}
+
+@media (min-width: 681px) {
+  .right {
+    position: relative;
+    z-index: 2;
+    margin: 40px 4px 8px -2px;
+    transform: rotate(-4deg);
+  }
+}
+
 .taskbar {
   position: sticky;
   bottom: 8px;

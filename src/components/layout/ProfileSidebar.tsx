@@ -5,7 +5,7 @@ import { LINKS, asset } from '../../config'
 import { useState } from 'react'
 import styles from './Sidebar.module.css'
 
-export function ProfileSidebar() {
+export function ProfileSidebar({ slotRef }: { slotRef: (el: HTMLDivElement | null) => void }) {
   const [hasPhoto, setHasPhoto] = useState(true)
 
   return (
@@ -32,6 +32,7 @@ export function ProfileSidebar() {
       </Box>
 
       <VisitorCounter />
+      <div ref={slotRef} className={styles.slot} />
     </aside>
   )
 }

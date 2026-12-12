@@ -17,7 +17,7 @@ function Item({ to, children }: { to: string; children: ReactNode }) {
   )
 }
 
-export function NavSidebar() {
+export function NavSidebar({ slotRef }: { slotRef: (el: HTMLDivElement | null) => void }) {
   const navigate = useNavigate()
   const { mode, toggle } = useTheme()
   const [coward, setCoward] = useCoward()
@@ -69,6 +69,8 @@ export function NavSidebar() {
           modo covarde
         </label>
       </Box>
+
+      <div ref={slotRef} className={styles.slot} />
 
       <div className={styles.void} aria-hidden="true">
         <span>aqui não tem nada</span>

@@ -1,4 +1,5 @@
 .wrap {
+  container-type: inline-size;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -14,10 +15,11 @@
 }
 
 .button {
-  padding: 10px 22px;
+  max-width: 100%;
+  padding: 8px clamp(8px, 6cqi, 22px);
   cursor: pointer;
   font-family: var(--font-pixel);
-  font-size: 1.6rem;
+  font-size: clamp(1rem, 11cqi, 1.6rem);
   color: var(--md-on-error);
   background: var(--md-error);
   border: 4px outset color-mix(in srgb, var(--md-error) 60%, white);

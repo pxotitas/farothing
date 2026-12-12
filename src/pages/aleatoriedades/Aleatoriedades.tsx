@@ -13,9 +13,17 @@ import { Skeleton } from './Skeleton'
 import { ClickHere } from './useless/ClickHere'
 import { RenanBouncer } from './renan/RenanBouncer'
 import { renanPhotos } from './renan/photos'
+import { SidebarPortal } from '../../components/layout/SidebarPortal'
 import styles from './Aleatoriedades.module.css'
 
-type WindowDef = { id: string; title: string; icon: ReactNode; wide?: boolean; content: ReactNode }
+type WindowDef = {
+  id: string
+  title: string
+  icon: ReactNode
+  content: ReactNode
+  wide?: boolean
+  side?: 'left' | 'right'
+}
 
 const WINDOWS: WindowDef[] = [
   { id: 'xadrez', title: 'xadrez.exe', icon: <Chess />, wide: true, content: <ChessGame /> },
@@ -25,8 +33,8 @@ const WINDOWS: WindowDef[] = [
   { id: 'fuga', title: 'botão fujão', icon: <Zap />, content: <FleeButton /> },
   { id: 'ram', title: 'baixar mais ram', icon: <Download />, content: <RamDownload /> },
   { id: 'nada', title: 'clique pra nada', icon: <Cancel />, content: <NothingClicker /> },
-  { id: 'esqueleto', title: 'esqueleto.gif', icon: <Skull />, content: <Skeleton /> },
-  { id: 'premio', title: 'PARABÉNS!!!.exe', icon: <Gift />, content: <ClickHere /> },
+  { id: 'esqueleto', title: 'esqueleto.gif', icon: <Skull />, side: 'left', content: <Skeleton /> },
+  { id: 'premio', title: 'PARABÉNS!!!.exe', icon: <Gift />, side: 'right', content: <ClickHere /> },
 ]
 
 function usePageBackground() {
@@ -50,17 +58,26 @@ export function Aleatoriedades() {
   return (
     <>
       <div className={styles.desktop}>
-        {open.map((w) => (
-          <XpWindow
-            key={w.id}
-            title={w.title}
-            icon={w.icon}
-            className={w.wide ? styles.wide : undefined}
-            onClose={() => setClosed((c) => [...c, w.id])}
-          >
-            {w.content}
-          </XpWindow>
-        ))}
+        {open.map((w) => {
+          const frame = (
+            <XpWindow
+              key={w.id}
+              title={w.title}
+              icon={w.icon}
+              className={w.wide ? styles.wide : w.side ? styles[w.side] : undefined}
+              onClose={() => setClosed((c) => [...c, w.id])}
+            >
+              {w.content}
+            </XpWindow>
+          )
+          return w.side ? (
+            <SidebarPortal key={w.id} side={w.side}>
+              {frame}
+            </SidebarPortal>
+          ) : (
+            frame
+          )
+        })}
         {renanPhotos.length === 0 && (
           <XpWindow title="renan.exe" icon={<Image />}>
             <p>o renan ainda não chegou. coloca as fotos dele em <code>src/assets/renan/</code> e ele aparece.</p>
