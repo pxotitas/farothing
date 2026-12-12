@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { asset } from '../../config'
 import { readStorage, writeStorage } from '../../lib/storage'
 import { isCoward } from './coward'
+import { onFoxy } from './foxy'
 import styles from './FoxyJumpscare.module.css'
 
 const MIN_DELAY = 60_000
@@ -9,8 +10,17 @@ const MAX_DELAY = 360_000
 const CLIP_MS = 2_000
 
 export function FoxyJumpscare() {
-  const [active, setActive] = useState(false)
+  const [shot, setShot] = useState(0)
+  const counter = useRef(0)
   const video = useRef<HTMLVideoElement>(null)
+
+  useEffect(
+    () =>
+      onFoxy(() => {
+        if (!isCoward()) setShot(++counter.current)
+      }),
+    [],
+  )
 
   useEffect(() => {
     if (readStorage('foxy', sessionStorage)) return
@@ -23,7 +33,7 @@ export function FoxyJumpscare() {
       timer = window.setTimeout(() => {
         if (isCoward() || document.hidden) return
         writeStorage('foxy', '1', sessionStorage)
-        setActive(true)
+        setShot(++counter.current)
       }, delay)
     }
 
@@ -38,14 +48,14 @@ export function FoxyJumpscare() {
 
   useEffect(() => {
     const el = video.current
-    if (!active || !el) return
+    if (!shot || !el) return
     el.currentTime = 0
-    el.play().catch(() => setActive(false))
-    const stop = window.setTimeout(() => setActive(false), CLIP_MS)
+    el.play().catch(() => setShot(0))
+    const stop = window.setTimeout(() => setShot(0), CLIP_MS)
     return () => window.clearTimeout(stop)
-  }, [active])
+  }, [shot])
 
-  if (!active) return null
+  if (!shot) return null
 
   return (
     <div className={styles.overlay} role="presentation">
