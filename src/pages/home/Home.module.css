@@ -1,0 +1,202 @@
+.hero {
+  padding: 12px 16px 8px;
+  background: var(--md-surface-container-lowest);
+  border: 1px solid var(--md-outline-variant);
+  border-radius: var(--radius);
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 9vw, 5.5rem);
+  line-height: 1;
+  color: var(--md-tertiary-container);
+  text-shadow:
+    -2px -2px 0 var(--md-tertiary),
+    2px -2px 0 var(--md-tertiary),
+    -2px 2px 0 var(--md-tertiary),
+    2px 2px 0 var(--md-tertiary),
+    4px 4px 0 var(--md-primary-container);
+}
+
+.hero p {
+  margin: 6px 0 0;
+  color: var(--md-on-surface-variant);
+}
+
+.clap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 12px 0;
+  font-size: 0.9rem;
+}
+
+.clap button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 12px;
+  cursor: pointer;
+  color: var(--md-on-tertiary-container);
+  background: var(--md-tertiary-container);
+  border: 1px solid var(--md-tertiary);
+  border-radius: 3px;
+  box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--md-tertiary) 30%, transparent);
+}
+
+.clap button:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+.clap button svg {
+  width: 16px;
+  height: 16px;
+}
+
+.clap span {
+  font-family: var(--font-pixel);
+  color: var(--md-tertiary);
+}
+
+.bulletinFrame {
+  padding: 10px;
+  background-color: var(--md-primary-container);
+  background-image: var(--gingham);
+  background-size: 14px 14px;
+  border-radius: 2px;
+}
+
+.bulletin {
+  padding: 6px 12px 10px;
+  background: var(--md-surface-container-lowest);
+  border: 2px dashed var(--md-primary);
+}
+
+.bulletin h3 {
+  text-align: center;
+  font-size: 1.1rem;
+  color: var(--md-primary);
+}
+
+.bulletin article + article {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dotted var(--md-outline-variant);
+}
+
+.bulletin time {
+  font-size: 0.8rem;
+  color: var(--md-on-surface-variant);
+  text-decoration: underline dotted;
+}
+
+.bulletin p {
+  margin: 2px 0 0;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  align-items: start;
+}
+
+@media (max-width: 760px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.calendar {
+  border-collapse: collapse;
+  font-size: 0.8rem;
+  text-align: center;
+  background: var(--md-surface-container-lowest);
+  border: 1px solid var(--md-outline-variant);
+}
+
+.calendar caption {
+  padding: 3px;
+  font-family: var(--font-pixel);
+  color: var(--md-on-secondary-container);
+  background: var(--md-secondary-container);
+  border: 1px solid var(--md-outline-variant);
+  border-bottom: 0;
+}
+
+.calendar th,
+.calendar td {
+  width: 32px;
+  padding: 3px 0;
+  border: 1px solid var(--md-outline-variant);
+}
+
+.calendar th {
+  font-weight: 400;
+  background: var(--md-surface-container);
+}
+
+.calendar th:first-child,
+.calendar td:first-child {
+  color: var(--md-error);
+}
+
+.calendar th:last-child,
+.calendar td:last-child {
+  color: var(--md-tertiary);
+}
+
+.calendar td.today {
+  color: var(--md-on-primary);
+  background: var(--md-primary);
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.buttons a,
+.buttons > li > span {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 88px;
+  height: 31px;
+  padding: 0 4px;
+  overflow: hidden;
+  line-height: 1.05;
+  text-decoration: none;
+  color: var(--md-on-primary-container);
+  background: var(--md-primary-container);
+  border: 1px solid var(--md-primary);
+  outline: 1px solid var(--md-surface-container-lowest);
+  outline-offset: -2px;
+}
+
+.buttons li:nth-child(even) a,
+.buttons li:nth-child(even) > span {
+  color: var(--md-on-tertiary-container);
+  background: var(--md-tertiary-container);
+  border-color: var(--md-tertiary);
+}
+
+.buttons strong {
+  font-family: var(--font-pixel);
+  font-weight: 400;
+  font-size: 0.8rem;
+}
+
+.buttons span span {
+  font-size: 0.6rem;
+}
+
+.buttons a span {
+  font-size: 0.6rem;
+}

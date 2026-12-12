@@ -186,3 +186,9 @@
 .void:hover span {
   color: var(--md-on-surface-variant);
 }
+
+@media (max-width: 680px) {
+  .void {
+    min-height: 48px;
+  }
+}
