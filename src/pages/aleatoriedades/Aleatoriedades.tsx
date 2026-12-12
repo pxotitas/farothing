@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react'
-import { Chess, Laugh, Globe, Video, Zap, Download, Cancel, Image, Skull } from 'pixelarticons/react'
+import { Chess, Laugh, Globe, Video, Zap, Download, Cancel, Image, Skull, Gift } from 'pixelarticons/react'
 import { XpWindow } from '../../components/ui/XpWindow'
 import { asset } from '../../config'
 import { ChessGame } from './chess/ChessGame'
@@ -10,6 +10,7 @@ import { FleeButton } from './useless/FleeButton'
 import { RamDownload } from './useless/RamDownload'
 import { NothingClicker } from './useless/NothingClicker'
 import { Skeleton } from './Skeleton'
+import { ClickHere } from './useless/ClickHere'
 import { RenanBouncer } from './renan/RenanBouncer'
 import { renanPhotos } from './renan/photos'
 import styles from './Aleatoriedades.module.css'
@@ -25,6 +26,7 @@ const WINDOWS: WindowDef[] = [
   { id: 'ram', title: 'baixar mais ram', icon: <Download />, content: <RamDownload /> },
   { id: 'nada', title: 'clique pra nada', icon: <Cancel />, content: <NothingClicker /> },
   { id: 'esqueleto', title: 'esqueleto.gif', icon: <Skull />, content: <Skeleton /> },
+  { id: 'premio', title: 'PARABÉNS!!!.exe', icon: <Gift />, content: <ClickHere /> },
 ]
 
 function usePageBackground() {
