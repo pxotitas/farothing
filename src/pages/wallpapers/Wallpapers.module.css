@@ -1,0 +1,131 @@
+.muted {
+  font-size: 0.9rem;
+  color: var(--md-on-surface-variant);
+}
+
+.empty {
+  padding: 12px;
+  text-align: center;
+  border: 1px dashed var(--md-outline);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 10px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.grid button {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 4px;
+  cursor: zoom-in;
+  text-align: left;
+  background: var(--md-surface-container-low);
+  border: 1px solid var(--md-outline-variant);
+  border-radius: 2px;
+}
+
+.grid button:hover {
+  background: var(--md-primary-container);
+  border-color: var(--md-primary);
+}
+
+.grid img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  background: var(--md-surface-container-high);
+}
+
+.grid span {
+  padding: 4px 2px 0;
+  overflow: hidden;
+  font-size: 0.85rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.viewer {
+  width: min(1100px, 94vw);
+  max-height: 94vh;
+  padding: 0;
+  color: var(--md-on-surface);
+  background: var(--md-surface-container-lowest);
+  border: 3px solid var(--md-primary);
+  border-radius: 8px 8px 0 0;
+}
+
+.viewer::backdrop {
+  background: color-mix(in srgb, var(--md-primary) 35%, rgb(0 0 0 / 60%));
+}
+
+.viewer header,
+.viewer footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 8px;
+}
+
+.viewer header {
+  color: var(--md-on-primary);
+  background: var(--md-primary);
+}
+
+.viewer header h2 {
+  font-size: 1rem;
+}
+
+.viewer header button {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  cursor: pointer;
+  color: var(--md-on-error);
+  background: var(--md-error);
+  border: 1px solid var(--md-on-error);
+  border-radius: 3px;
+}
+
+.viewer header button svg {
+  width: 16px;
+  height: 16px;
+}
+
+.viewer img {
+  display: block;
+  width: 100%;
+  max-height: calc(94vh - 90px);
+  object-fit: contain;
+  background: #000;
+}
+
+.viewer footer {
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+}
+
+.viewer footer div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.original {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.original svg {
+  width: 16px;
+  height: 16px;
+}
