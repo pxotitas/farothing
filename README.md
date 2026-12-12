@@ -1,6 +1,6 @@
-# farothing
+# farofa de areia
 
-o cantinho do farofa na internet. react + typescript + vite, publicado no github pages.
+o cantinho do farofa na internet (repo `farothing`). react + typescript + vite, publicado no github pages.
 
 ```sh
 npm install

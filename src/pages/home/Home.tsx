@@ -16,7 +16,7 @@ export function Home() {
 
       <Box title="bem-vindo ao cantinho! aceita uma farofa?" variant="tab">
         <p>
-          este é o <strong>farofa de areira</strong>, uma merda q a prego fudida fez pra mim (eu sei q é isso q vc ta pensando farofiski).
+          este é o <strong>farofa de areia</strong>, uma merda q a prego fudida fez pra mim (eu sei q é isso q vc ta pensando farofiski).
         </p>
         <p>
           aqui tem um <Link to="/blog">blog</Link> com textos que ninguém pediu, um{' '}

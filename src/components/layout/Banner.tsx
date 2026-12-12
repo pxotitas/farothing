@@ -7,7 +7,7 @@ export function Banner() {
     <header className={styles.banner}>
       <Link to="/" className={styles.title}>
         <Music className={styles.note} aria-hidden="true" />
-        farofa's cantinho
+        farofa de areia
         <Heart className={styles.heart} aria-hidden="true" />
       </Link>
       <p className={styles.marquee} aria-hidden="true">
