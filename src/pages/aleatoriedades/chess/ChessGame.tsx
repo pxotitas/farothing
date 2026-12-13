@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import { Chess, type Move, type Square } from 'chess.js'
 import { Chessboard, type PieceDropHandlerArgs, type PieceHandlerArgs, type SquareHandlerArgs } from 'react-chessboard'
-import { StockfishEngine } from '../../../lib/stockfish'
+import { preloadEngine, StockfishEngine } from '../../../lib/stockfish'
 import { readStorage, writeStorage } from '../../../lib/storage'
-import { LEVELS, statusMessage } from './messages'
+import { LEVELS, SKYNET_FALLBACK, statusMessage } from './messages'
 import { playChessSound } from './sounds'
 import { buildSquareStyles, pickPop, soundFor, squarePosition, type LastMove } from './effects'
 import { Button } from '../../../components/ui/Button'
@@ -18,20 +18,53 @@ export function ChessGame() {
   const [fen, setFen] = useState(game.fen())
   const [level, setLevel] = useState(1)
   const [thinking, setThinking] = useState(false)
+  const [depth, setDepth] = useState(0)
+  const [engineReady, setEngineReady] = useState(0)
+  const [download, setDownload] = useState<number | null>(null)
+  const [fallback, setFallback] = useState(false)
   const [last, setLast] = useState<LastMove | null>(null)
   const [selected, setSelected] = useState<Square | null>(null)
   const [pop, setPop] = useState<Pop | null>(null)
   const [shake, setShake] = useState(0)
   const [muted, setMuted] = useState(() => readStorage('xadrez-mudo') === '1')
 
-  useEffect(() => {
-    engine.current = new StockfishEngine()
-    return () => engine.current?.dispose()
-  }, [])
+  useEffect(() => () => engine.current?.dispose(), [])
+
+  const config = fallback && LEVELS[level].engine === 'full' ? { ...LEVELS[level], ...SKYNET_FALLBACK } : LEVELS[level]
 
   useEffect(() => {
-    engine.current?.setSkill(LEVELS[level].skill)
-  }, [level])
+    let alive = true
+
+    const prepare = async () => {
+      if (engine.current?.kind !== config.engine) {
+        engine.current?.dispose()
+        engine.current = null
+        if (config.engine === 'full') {
+          setDownload(0)
+          try {
+            await preloadEngine('full', (ratio) => alive && setDownload(ratio))
+          } catch {
+            if (alive) {
+              setDownload(null)
+              setFallback(true)
+            }
+            return
+          }
+          if (!alive) return
+          setDownload(null)
+        }
+        engine.current = new StockfishEngine(config.engine)
+      }
+      engine.current.cancel()
+      engine.current.configure(config.options)
+      setEngineReady((n) => n + 1)
+    }
+
+    void prepare()
+    return () => {
+      alive = false
+    }
+  }, [config.engine, config.options])
 
   useEffect(() => {
     if (!pop) return
@@ -89,7 +122,8 @@ export function ChessGame() {
     let cancelled = false
     const timer = window.setTimeout(async () => {
       setThinking(true)
-      const uci = await engine.current!.bestMove(game.fen(), LEVELS[level].movetime)
+      setDepth(0)
+      const uci = await engine.current!.bestMove(game.fen(), config.movetime, (d) => !cancelled && setDepth(d))
       if (cancelled) return
       setThinking(false)
       if (!uci || uci === '(none)') return
@@ -102,9 +136,10 @@ export function ChessGame() {
     return () => {
       cancelled = true
       window.clearTimeout(timer)
+      setThinking(false)
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [fen, level, game])
+  }, [fen, engineReady, game])
 
   const resetFx = () => {
     setLast(null)
@@ -113,7 +148,7 @@ export function ChessGame() {
   }
 
   const restart = () => {
-    engine.current?.cancel()
+    engine.current?.newGame()
     setThinking(false)
     game.reset()
     resetFx()
@@ -124,6 +159,7 @@ export function ChessGame() {
     if (thinking) return
     game.undo()
     if (game.turn() === 'b') game.undo()
+    engine.current?.newGame()
     resetFx()
     setFen(game.fen())
   }
@@ -163,7 +199,9 @@ export function ChessGame() {
 
       <div className={styles.side}>
         <p className={styles.status} aria-live="polite">
-          {statusMessage(game, thinking)}
+          {download !== null
+            ? `baixando o cérebro da skynet... ${Math.round(download * 100)}%`
+            : statusMessage(game, thinking, depth)}
         </p>
 
         <label className={styles.field}>
@@ -176,7 +214,11 @@ export function ChessGame() {
             ))}
           </select>
         </label>
-        <p className={styles.hint}>{LEVELS[level].hint}</p>
+        <p className={styles.hint}>
+          {fallback && LEVELS[level].engine === 'full'
+            ? 'o cérebro completo não carregou, então a skynet tá usando a versão compacta no máximo.'
+            : LEVELS[level].hint}
+        </p>
 
         <div className={styles.actions}>
           <Button onClick={restart}>novo jogo</Button>
